@@ -1,0 +1,41 @@
+
+# Este arquivo foi gerado automaticamente pelo script de conversão.
+#
+# ATENÇÃO: Você DEVE editar os campos 'path', 'train' e 'val' abaixo
+# para que apontem para os locais corretos no seu computador.
+#
+# 'path' deve ser o caminho absoluto para a pasta principal do seu dataset.
+# 'train' e 'val' devem ser os caminhos relativos (dentro do 'path') 
+# para as pastas que contêm suas imagens de treino e validação.
+#
+# Exemplo de estrutura de pastas recomendada:
+# /home/marcos/meu_tcc/datasets/sar_urbano/
+#   data.yaml  <-- (Este arquivo)
+#   images/
+#     train/
+#       img10.png
+#       ...
+#     val/
+#       img70.png
+#       ...
+#   labels/  <-- (A pasta 'labels_yolo' que este script criou)
+#     train/
+#       img10.txt
+#       ...
+#     val/
+#       img70.txt
+#       ...
+#
+# Com a estrutura acima, seu 'path' seria: /home/marcos/meu_tcc/datasets/sar_urbano
+# E os campos 'train' e 'val' estariam corretos como 'images/train' e 'images/val'
+# (Assumindo que você dividiu suas imagens e labels nessas pastas)
+
+path: /caminho/absoluto/para/seu/dataset  # MUDE ISSO
+train: images/train                       # MUDE ISSO (ou aponte para 'images' se não for dividir)
+val: images/val                           # MUDE ISSO (ou aponte para 'images' se não for dividir)
+
+# Nomes das classes (gerados automaticamente)
+names:
+  0: cidade
+  1: rio
+

@@ -1,0 +1,15 @@
+
+path: C:\Users\Marcos Eduardo\OneDrive\Área de Trabalho\Nova pasta\meu_projeto\images
+
+
+train: train
+val: val
+
+
+nc: 2
+
+
+names:
+  0: cidade
+  1: rio
+  # Adicione mais classes conforme necessário (3: 'objeto_3', etc.)
